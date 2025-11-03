@@ -1,0 +1,485 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Semarang Fest 2025</title>
+  <meta name="description" content="Landing page promosi Jakarta Fest 2025 dengan countdown, line-up, jadwal, dan tiket." />
+
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-offset="80" tabindex="0">
+
+  <header>
+    <nav id="mainNav" class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top shadow-sm" aria-label="Navigasi utama">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#home">
+          <i class="bi bi-music-note-beamed me-2"></i>Semarang Fest 2025
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navContent" aria-controls="navContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navContent">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="#lineup">Line-up</a></li>
+            <li class="nav-item"><a class="nav-link" href="#schedule">Schedule</a></li>
+            <li class="nav-item"><a class="nav-link" href="#tickets">Tickets</a></li>
+            <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="home" class="pt-5">
+    <section class="hero-section text-light d-flex align-items-center" aria-label="Hero">
+      <div class="container text-center">
+        <h1 class="display-5 fw-bold">Semarang Fest 2025</h1>
+        <p class="lead mb-4">10–12 Desember 2025 · PRPP, Semarang</p>
+
+        <div class="countdown d-flex justify-content-center gap-3 mb-4" aria-live="polite">
+          <div class="time-box">
+            <span id="days" class="time-value">0</span>
+            <span class="time-label">Hari</span>
+          </div>
+          <div class="time-box">
+            <span id="hours" class="time-value">0</span>
+            <span class="time-label">Jam</span>
+          </div>
+          <div class="time-box">
+            <span id="minutes" class="time-value">0</span>
+            <span class="time-label">Menit</span>
+          </div>
+          <div class="time-box">
+            <span id="seconds" class="time-value">0</span>
+            <span class="time-label">Detik</span>
+          </div>
+        </div>
+
+        <div class="d-flex justify-content-center gap-3">
+          <a href="#tickets" class="btn btn-primary btn-lg">
+            <i class="bi bi-ticket-perforated me-1"></i>Beli Tiket
+          </a>
+          <button class="btn btn-outline-light btn-lg" data-bs-toggle="modal" data-bs-target="#registerModal">
+            <i class="bi bi-person-plus me-1"></i>Daftar Sekarang
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="py-5" aria-labelledby="aboutTitle">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-6">
+            <img class="img-fluid rounded-3 shadow" src="img/konser.png" alt="" />
+          </div>
+          <div class="col-lg-6">
+            <h2 id="aboutTitle" class="h1 mb-3">Tentang Semarang Fest</h2>
+            <p class="mb-4">
+              Semarang Fest 2025 menghadirkan artis nasional & internasional, food market, dan pengalaman musik 3 hari penuh.
+              Nikmati panggung spektakuler dengan kualitas audio premium.
+            </p>
+            <div class="row g-3">
+              <div class="col-6 d-flex">
+                <i class="bi bi-speaker fs-3 text-primary me-3"></i>
+                <div>
+                  <h3 class="h6 mb-1">Audio Premium</h3>
+                  <p class="small text-secondary mb-0">Pengalaman suara imersif.</p>
+                </div>
+              </div>
+              <div class="col-6 d-flex">
+                <i class="bi bi-people fs-3 text-primary me-3"></i>
+                <div>
+                  <h3 class="h6 mb-1">3 Hari, 2 Stage</h3>
+                  <p class="small text-secondary mb-0">Line-up padat & variatif.</p>
+                </div>
+              </div>
+              <div class="col-6 d-flex">
+                <i class="bi bi-geo-alt fs-3 text-primary me-3"></i>
+                <div>
+                  <h3 class="h6 mb-1">Lokasi Strategis</h3>
+                  <p class="small text-secondary mb-0">PRPP, mudah diakses.</p>
+                </div>
+              </div>
+              <div class="col-6 d-flex">
+                <i class="bi bi-bag-heart fs-3 text-primary me-3"></i>
+                <div>
+                  <h3 class="h6 mb-1">Food & Merch</h3>
+                  <p class="small text-secondary mb-0">Kuliner & merchandise resmi.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="lineup" class="py-5 bg-light" aria-labelledby="lineupTitle">
+      <h2 id="lineupTitle" class="h1 text-center mb-4">Line-up</h2>
+      <div class="container justify-content-center">
+        <div class="card mb-3">
+          <div class="row g-0">
+            <div class="col-md-4">
+              <img src="img/sheilaon7.png" class="img-fluid w-100 rounded-start" alt="...">
+            </div>
+            <div class="col-md-8">
+              <div class="card-body">
+                <h5 class="card-title">Sheila On 7</h5>
+                <p class="card-text small text-secondary mb-0">Pop Indie · Main Stage</p>
+                <div class="spotify-embed mt-2">
+                  <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/artist/6q87vizIEdEN4NvlR6mjfT?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card mb-3">
+          <div class="row g-0">
+            <div class="col-md-4">
+              <img src="img/hindia.png" class="img-fluid w-100 rounded-start" alt="...">
+            </div>
+            <div class="col-md-8">
+              <div class="card-body">
+                <h5 class="card-title">Hindia</h5>
+                <p class="card-text small text-secondary mb-0">Indie · Main Stage</p>
+                <div class="spotify-embed mt-2">
+                  <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/artist/51kyrUsAVqUBcoDEMFkX12?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card mb-3">
+          <div class="row g-0">
+            <div class="col-md-4">
+              <img src="img/bernadya.png" class="img-fluid w-100 rounded-start" alt="...">
+            </div>
+            <div class="col-md-8">
+              <div class="card-body">
+                <h5 class="card-title">Bernadya</h5>
+                <p class="card-text small text-secondary mb-0">Pop · Sunset Stage</p>
+                <div class="spotify-embed mt-2">
+                  <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/artist/47z98pKd71yIbgXwe9LPVC?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card mb-3">
+          <div class="row g-0">
+            <div class="col-md-4">
+              <img src="img/antinrml.png" class="img-fluid w-100 rounded-start" style="max-height: 250px; object-fit: cover;" alt="...">
+            </div>
+            <div class="col-md-8">
+              <div class="card-body">
+                <h5 class="card-title">Tenxi</h5>
+                <p class="card-text small text-secondary mb-0">Hipdut · Sunset Stage</p>
+                <div class="spotify-embed mt-2">
+                  <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/artist/6vP4azTCk053nGL0xAYnVH?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="schedule" class="py-5" aria-labelledby="scheduleTitle">
+      <div class="container">
+        <h2 id="scheduleTitle" class="h1 text-center mb-4">Schedule</h2>
+
+        <ul class="nav nav-pills justify-content-center mb-4" id="scheduleTabs" role="tablist">
+          <li class="nav-item" role="presentation">
+            <button class="nav-link active" id="fri-tab" data-bs-toggle="pill" data-bs-target="#fri" type="button" role="tab" aria-controls="fri" aria-selected="true">Jumat</button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" id="sat-tab" data-bs-toggle="pill" data-bs-target="#sat" type="button" role="tab" aria-controls="sat" aria-selected="false">Sabtu</button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" id="sun-tab" data-bs-toggle="pill" data-bs-target="#sun" type="button" role="tab" aria-controls="sun" aria-selected="false">Minggu</button>
+          </li>
+        </ul>
+
+        <div class="tab-content">
+          <div class="tab-pane fade show active" id="fri" role="tabpanel" aria-labelledby="fri-tab">
+            <div class="table-responsive">
+              <table class="table align-middle">
+                <thead>
+                  <tr>
+                    <th>Waktu</th>
+                    <th>Stage</th>
+                    <th>Performer</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>17:00</td>
+                    <td>Sunset</td>
+                    <td>Bernadya</td>
+                  </tr>
+                  <tr>
+                    <td>19:00</td>
+                    <td>Main</td>
+                    <td>Sheila On 7</td>
+                  </tr>
+                  <tr>
+                    <td>21:00</td>
+                    <td>Main</td>
+                    <td>Hindia</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="tab-pane fade" id="sat" role="tabpanel" aria-labelledby="sat-tab">
+            <div class="table-responsive">
+              <table class="table align-middle">
+                <thead>
+                  <tr>
+                    <th>Waktu</th>
+                    <th>Stage</th>
+                    <th>Performer</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>16:00</td>
+                    <td>Sunset</td>
+                    <td>Tenxi</td>
+                  </tr>
+                  <tr>
+                    <td>18:30</td>
+                    <td>Main</td>
+                    <td>Sheila On 7</td>
+                  </tr>
+                  <tr>
+                    <td>20:30</td>
+                    <td>Main</td>
+                    <td>Bernadya</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="tab-pane fade" id="sun" role="tabpanel" aria-labelledby="sun-tab">
+            <div class="table-responsive">
+              <table class="table align-middle">
+                <thead>
+                  <tr>
+                    <th>Waktu</th>
+                    <th>Stage</th>
+                    <th>Performer</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>15:00</td>
+                    <td>Sunset</td>
+                    <td>Hindia</td>
+                  </tr>
+                  <tr>
+                    <td>18:00</td>
+                    <td>Main</td>
+                    <td>Sheila On 7</td>
+                  </tr>
+                  <tr>
+                    <td>20:00</td>
+                    <td>Main</td>
+                    <td>Tenxi & Friends</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="tickets" class="py-5 bg-light" aria-labelledby="ticketTitle">
+      <div class="container">
+        <h2 id="ticketTitle" class="h1 text-center mb-4">Tickets</h2>
+        <div class="row g-4">
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card h-100 shadow-sm">
+              <div class="card-body d-flex flex-column">
+                <h3 class="h4">Basic</h3>
+                <p class="text-secondary">Akses harian</p>
+                <h4 class="display-6 mb-3">Rp 250.000</h4>
+                <ul class="list-unstyled small flex-grow-1">
+                  <li><i class="bi bi-check2 me-2 text-success"></i>Masuk 1 hari</li>
+                  <li><i class="bi bi-check2 me-2 text-success"></i>Sunset Stage</li>
+                  <li><i class="bi bi-x me-2 text-danger"></i>Merch bundle</li>
+                </ul>
+                <button class="btn btn-primary mt-3" data-bs-toggle="modal" data-bs-target="#registerModal">Pilih Basic</button>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card h-100 shadow border-primary">
+              <div class="card-header bg-primary text-white text-center">Paling Populer</div>
+              <div class="card-body d-flex flex-column">
+                <h3 class="h4">VIP</h3>
+                <p class="text-secondary">Akses penuh</p>
+                <h4 class="display-6 mb-3">Rp 650.000</h4>
+                <ul class="list-unstyled small flex-grow-1">
+                  <li><i class="bi bi-check2 me-2 text-success"></i>Masuk 3 hari</li>
+                  <li><i class="bi bi-check2 me-2 text-success"></i>Main & Sunset Stage</li>
+                  <li><i class="bi bi-check2 me-2 text-success"></i>Merch bundle</li>
+                </ul>
+                <button class="btn btn-primary mt-3" data-bs-toggle="modal" data-bs-target="#registerModal">Pilih VIP</button>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-lg-4">
+            <article class="p-4 bg-white rounded-3 h-100 shadow-sm border">
+              <h3 class="h4">Benefit Tiket</h3>
+              <p class="small text-secondary">Semua tiket termasuk e-ticket & panduan masuk.</p>
+              <ul class="small mb-0">
+                <li>Gate khusus e-ticket</li>
+                <li>Cashless payment area</li>
+                <li>Support center on-site</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="py-5" aria-labelledby="faqTitle">
+      <div class="container">
+        <h2 id="faqTitle" class="h1 text-center mb-4">FAQ</h2>
+        <div class="accordion" id="faqAccordion">
+          <div class="accordion-item">
+            <h3 class="accordion-header" id="q1">
+              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#a1" aria-expanded="true" aria-controls="a1">
+                Apakah tiket bisa refund?
+              </button>
+            </h3>
+            <div id="a1" class="accordion-collapse collapse show" aria-labelledby="q1" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                Tiket tidak dapat direfund kecuali acara dibatalkan panitia.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header" id="q2">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#a2" aria-expanded="false" aria-controls="a2">
+                Apakah tersedia parkir?
+              </button>
+            </h3>
+            <div id="a2" class="accordion-collapse collapse" aria-labelledby="q2" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                Area parkir tersedia di sekitar PRPP, disarankan menggunakan transportasi publik.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="py-5 bg-light" aria-labelledby="contactTitle">
+      <div class="container">
+        <h2 id="contactTitle" class="h1 text-center mb-4">Contact</h2>
+        <div class="row g-4">
+          <div class="col-md-6">
+            <div class="p-4 bg-white rounded-3 shadow-sm h-100">
+              <h3 class="h5">Lokasi</h3>
+              <p class="mb-2 small text-secondary">PRPP , Semarang</p>
+              <div class="ratio ratio-16x9 rounded-3 overflow-hidden">
+                <img src="assets/images/map-placeholder.jpg" alt="Peta lokasi PRPP Semarang" />
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <form class="p-4 bg-white rounded-3 shadow-sm h-100" id="contactForm" novalidate>
+              <h3 class="h5 mb-3">Kirim Pesan</h3>
+              <div class="mb-3">
+                <label for="name" class="form-label">Nama</label>
+                <input type="text" id="name" class="form-control" required />
+                <div class="invalid-feedback">Nama wajib diisi.</div>
+              </div>
+              <div class="mb-3">
+                <label for="email" class="form-label">Email</label>
+                <input type="email" id="email" class="form-control" required />
+                <div class="invalid-feedback">Email tidak valid.</div>
+              </div>
+              <div class="mb-3">
+                <label for="message" class="form-label">Pesan</label>
+                <textarea id="message" class="form-control" rows="4" required></textarea>
+                <div class="invalid-feedback">Pesan wajib diisi.</div>
+              </div>
+              <button class="btn btn-primary" type="submit">Kirim</button>
+              <p id="contactStatus" class="small mt-2 text-success d-none">Pesan terkirim!</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="py-4 bg-dark text-light">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+      <div class="small">&copy; 2025 Semarang Fest. All rights reserved.</div>
+      <div class="d-flex gap-3">
+        <a class="text-light" href="#" aria-label="Instagram"><i class="bi bi-instagram fs-5"></i></a>
+        <a class="text-light" href="#" aria-label="Twitter"><i class="bi bi-twitter-x fs-5"></i></a>
+        <a class="text-light" href="#" aria-label="YouTube"><i class="bi bi-youtube fs-5"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <button id="backToTop" class="btn btn-primary back-to-top" aria-label="Kembali ke atas">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+
+  <div class="modal fade" id="registerModal" tabindex="-1" aria-labelledby="registerTitle" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title fs-5" id="registerTitle">Daftar Semarang Fest 2025</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button>
+        </div>
+        <div class="modal-body">
+          <form id="registerForm" novalidate>
+            <div class="mb-3">
+              <label for="regName" class="form-label">Nama Lengkap</label>
+              <input type="text" id="regName" class="form-control" required />
+              <div class="invalid-feedback">Nama wajib diisi.</div>
+            </div>
+            <div class="mb-3">
+              <label for="regEmail" class="form-label">Email</label>
+              <input type="email" id="regEmail" class="form-control" required />
+              <div class="invalid-feedback">Email tidak valid.</div>
+            </div>
+            <button type="submit" class="btn btn-primary w-100">Kirim</button>
+            <p id="registerStatus" class="small mt-2 text-success d-none">Pendaftaran berhasil!</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
